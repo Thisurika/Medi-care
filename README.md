@@ -24,7 +24,7 @@ The system allows patients to book appointments, doctors to manage consultations
 - Doctor Registration
 - Role-Based Authentication
 - Password Encryption
-- Forgot Password *(Optional)*
+- Forgot Password *(Optional)*.
 
 ---
 
